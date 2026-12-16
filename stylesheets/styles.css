@@ -269,7 +269,7 @@ header ul {
 
 header li {
 	list-style-type: none;
-	width:162px;
+	width:170px;
 	height:15px;
 	margin: 8px 0px 2px 0px;
 	line-height: 1em;
@@ -381,12 +381,6 @@ footer {
 
   header a small {
     display:inline;
-  }
-
-  header ul {
-    position:absolute;
-    right:130px;
-    top:84px;
   }
 }
 
